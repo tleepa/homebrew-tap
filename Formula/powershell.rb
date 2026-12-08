@@ -1,7 +1,7 @@
 class Powershell < Formula
   desc "Cross-platform shell"
   homepage "https://github.com/PowerShell/PowerShell"
-  # version "7.7.0"
+  # version "7.7.1"
   license "MIT"
 
   livecheck do
@@ -15,19 +15,19 @@ class Powershell < Formula
   end
 
   if OS.mac?
-    url "https://github.com/PowerShell/PowerShell/releases/download/v7.7.0/powershell-7.7.0-osx-arm64.tar.gz"
-    sha256 "76449f078f30193fce9cdf6610b77fda14f4224cafcbdf230245ec0dab9ef10d"
+    url "https://github.com/PowerShell/PowerShell/releases/download/v7.7.1/powershell-7.7.1-osx-arm64.tar.gz"
+    sha256 "3f52dfa9246041c054f5014f43662e0823c25ad4a0e61401c878ad15b7863e27"
   end
 
   if OS.linux?
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/PowerShell/PowerShell/releases/download/v7.7.0/powershell-7.7.0-linux-x64.tar.gz"
-      sha256 "c89d9c682d2c403dfe726f3df948e359675235a5bd6fab535776de69729ca0cb"
+      url "https://github.com/PowerShell/PowerShell/releases/download/v7.7.1/powershell-7.7.1-linux-x64.tar.gz"
+      sha256 "a65a8c81e51dbc4d4f492c737b0a0c635444107748bfb470b04819932dde79eb"
     end
 
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/PowerShell/PowerShell/releases/download/v7.7.0/powershell-7.7.0-linux-arm64.tar.gz"
-      sha256 "e59c89776eaa59790d44b3edd14277435225ab08b6e7603763101b89de83d935"
+      url "https://github.com/PowerShell/PowerShell/releases/download/v7.7.1/powershell-7.7.1-linux-arm64.tar.gz"
+      sha256 "e406d329edfec0a7c14b97acfce69c58365a4c709c8b682f1b4f71c0988d8ea1"
     end
   end
 
