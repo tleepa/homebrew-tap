@@ -1,7 +1,7 @@
 class Bicep < Formula
   desc "Declarative language for describing and deploying Azure resources"
   homepage "https://github.com/Azure/bicep"
-  # version "0.49.2"
+  # version "0.50.24"
   license "MIT"
 
   livecheck do
@@ -14,19 +14,19 @@ class Bicep < Formula
   end
 
   if OS.mac?
-    url "https://github.com/Azure/bicep/releases/download/v0.49.2/bicep-osx-arm64"
-    sha256 "8ae74a6cf9cbba0cb220c40cf0e955f98d59df950afab07c21b7bcb78c9c5d68"
+    url "https://github.com/Azure/bicep/releases/download/v0.50.24/bicep-osx-arm64"
+    sha256 "73ad379452de172d53c552efd2c5352bd544fe375c03c4d76e38729646e4cd71"
   end
 
   if OS.linux?
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Azure/bicep/releases/download/v0.49.2/bicep-linux-x64"
-      sha256 "0ab9de90c2493f206f8281bae74f9ee2d5ed3605548dab1adf41fef185e1f7c5"
+      url "https://github.com/Azure/bicep/releases/download/v0.50.24/bicep-linux-x64"
+      sha256 "34ed5bae619f0f3ed2a131ea8b297a4a7236ca848ff31118a36732b52885a01f"
     end
 
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Azure/bicep/releases/download/v0.49.2/bicep-linux-arm64"
-      sha256 "48d8f152bd78c8848a41a07ac2d12b573306d9329fc961a85354a98a95cc275e"
+      url "https://github.com/Azure/bicep/releases/download/v0.50.24/bicep-linux-arm64"
+      sha256 "d14c0eca310fba0e57215b8b36c00f8e7bdd08cff82ed7ab30a749effc971f7d"
     end
   end
 
